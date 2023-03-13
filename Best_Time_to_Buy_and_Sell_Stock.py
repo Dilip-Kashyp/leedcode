@@ -1,3 +1,4 @@
+import utils.session
 def maxprofit( prices ):
     min_price = [0]
     max_profit = 0
